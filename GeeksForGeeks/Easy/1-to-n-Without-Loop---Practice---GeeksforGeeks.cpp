@@ -7,7 +7,7 @@
 - Status: Accepted
 - Runtime: N/A
 - Memory: N/A
-- Solved At: 2027-01-01T05:56:57.745Z
+- Solved At: 2027-01-01T05:57:03.475Z
 
 ## Code
 ```cpp
